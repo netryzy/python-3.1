@@ -1,0 +1,8 @@
+__pycache__/
+.Python
+.venv
+.vscode/
+.idea/
+*.swp
+*.swo
+
